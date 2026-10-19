@@ -1,12 +1,13 @@
+ 
 <div align="center">
   <h1>Hi, I'm Quy Phuc Le 👋</h1>
-  <p><strong>Information Technology Student @ HCMUS</strong> · Aspiring Java Backend Developer</p>
+  <p><strong>Information Technology Honors Student @ FIT HCMUS</strong> · Aspiring Java Backend Developer</p>
   <p>I enjoy turning what I learn into practical projects, with a focus on clean code, reliable APIs, and solid fundamentals.</p>
 </div>
 
 ### 👨‍💻 About Me
 
-- 🎓 Studying Information Technology at the **University of Science, VNU-HCM (HCMUS)**.
+- 🎓 Pursuing a B.Sc. in **Information Technology (Honors Program)** at the **University of Science, VNU-HCM (HCMUS)**.
 - ☕ Currently focused on **Java backend development** with **Spring Boot** and **PostgreSQL**.
 - 🧪 Learning to build maintainable services through layered architecture, database design, and automated testing.
 - 🧩 Practicing **data structures and algorithms** in **C++**.
