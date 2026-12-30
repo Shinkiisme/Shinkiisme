@@ -78,6 +78,6 @@ It's hard to tell which way the train is moving from the middle frame alone. I a
 
 I'm listed as **Quy-Phuc Le** on three papers about VidQuest.
 
-Our paper on collaborative video search was selected for presentation at **SoICT 2026**. It describes how teammates review a sequence of events and adjust the timing of each match.
+I attended **SoICT 2026** in Ho Chi Minh City on December 4 and 5. Our paper, selected for presentation in session 4E, describes how teammates review a sequence of video search results and adjust the timing of each match.
 
 **MMM 2027** accepted two of our papers. The demo paper looks at how context from the full video helps locate an event. In the **Video Browser Showdown** paper, we describe how teammates share and review search results in VidQuest 2.0.
