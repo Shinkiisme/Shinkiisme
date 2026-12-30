@@ -1,58 +1,36 @@
- 
-<div align="center">
-  <h1>Hi, I'm Quy Phuc Le 👋</h1>
-  <p><strong>Information Technology Honors Student @ FIT HCMUS</strong> · Aspiring Java Backend Developer</p>
-  <p>I enjoy turning what I learn into practical projects, with a focus on clean code, reliable APIs, and solid fundamentals.</p>
-</div>
+<h1 align="center">Hi, I'm Lê Quý Phúc 👋</h1>
 
-### 👨‍💻 About Me
+<p align="center">
+  <strong>Java backend</strong> · IT Honors at <strong>HCMUS</strong> · Class of 2028
+</p>
 
-- 🎓 Pursuing a B.Sc. in **Information Technology (Honors Program)** at the **University of Science, VNU-HCM (HCMUS)**.
-- ☕ Currently focused on **Java backend development** with **Spring Boot** and **PostgreSQL**.
-- 🧪 Learning to build maintainable services through layered architecture, database design, and automated testing.
-- 🧩 Practicing **data structures and algorithms** in **C++**.
+I build APIs with **Spring Boot** and **PostgreSQL**. At the University of Science, VNU-HCM, I also build tools for my classmates and study how people find specific moments in videos.
 
-### 🛠️ Tech Stack
+## [Lumus](https://github.com/Shinkiisme/Lumus) · A planner for HCMUS students
 
-**Languages**
+*Where’s my next class, and what’s due tonight?* My university uses three Moodle sites. I started Lumus as a Rust app to sync deadlines across all three. Today it also tracks room changes and exam dates on desktop and Android.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+<p align="center">
+  <a href="https://lumus-app.vercel.app/#demo">
+    <img src="https://raw.githubusercontent.com/Shinkiisme/Lumus/67bd4885036bcbfc7acb4a97d364d7b2a9a7c5cf/docs/today.png" width="540" alt="Lumus showing the next class in room E202 and two assignments due tonight">
+  </a>
+  <br>
+  <a href="https://lumus-app.vercel.app/#demo">Watch the demo</a> · <a href="https://github.com/Shinkiisme/Lumus#tải-về">Download</a> · <a href="https://github.com/Shinkiisme/Lumus">Source code</a>
+</p>
 
-**Backend & Database**
+## Team projects
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+### [Clarune](https://github.com/thanhbinh55/AI-Powered-Helpdesk-Knowledge-Base) · AI helpdesk
 
-**Testing & Tools**
+*What happens if one agent accepts a draft just as another discards it?* I built the [reply drafting API](https://github.com/thanhbinh55/AI-Powered-Helpdesk-Knowledge-Base/pull/21) and wrote PostgreSQL integration tests for that race. I used row locks so a draft could only be applied once. I also [evaluated 39 cases](https://github.com/thanhbinh55/AI-Powered-Helpdesk-Knowledge-Base/blob/3c64305c86113ea7f992e1d0d2c8fb3aa75eaa3b/reports/testing/ai-evaluation.md), including four prompt injection attempts.
 
-![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+### [VidQuest](https://videobrowsershowdown.org/teams/) · Video search
 
-Also working with: **Spring JDBC**, **Mockito**, **MockMvc**, and **Testcontainers**.
+A single frame can look right even when the sequence of events is wrong. I built FastAPI endpoints for image search and a preview that lets teammates check what happened just before and after a match. I batched those lookups into one Elasticsearch query.
 
-### 🚀 Featured Project
+## Research & awards
 
-**Student Management API** — *Java · Spring Boot · PostgreSQL*
-
-A backend learning project that manages **students, courses, and enrollments**.
-
-- Built REST endpoints following a **Controller → Service → Repository** structure.
-- Used **DTOs**, request validation, and centralized exception handling.
-- Designed relational data with **foreign keys**, **unique constraints**, and database migrations using **Flyway**.
-- Wrote unit, controller, and PostgreSQL integration tests using **JUnit 5**, **Mockito**, **MockMvc**, and **Testcontainers**.
-- **Currently working toward:** pagination, sorting, and filtering.
-
-### 📚 Other Things I've Explored
-
-- **Algorithms & problem solving:** binary search, greedy algorithms, two pointers, and dynamic programming in C++.
-- **Operating systems:** hands-on exercises with **xv6** and Unix-style utilities.
-- **Android development:** building UI layouts with **Java** and **XML**.
-
-### 📫 Find Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-Shinkiisme-181717?style=flat-square&logo=github)](https://github.com/Shinkiisme)
+- **MMM 2027** · I co-authored two accepted VidQuest papers, one for the demo track and one for the [Video Browser Showdown](https://videobrowsershowdown.org/teams/).
+- **[SoICT 2026](https://easychair.org/smart-program/SOICT2026/2026-12-04.html#talk:333050)** · Our paper on collaborative video search was selected for presentation.
+- **Ho Chi Minh City AI Challenge 2026** · Our team placed **11th** and received the Potential Award.
+- **HCMUS** · I received the Academic Encouragement Scholarship for two consecutive semesters in 2024–25.
