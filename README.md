@@ -20,6 +20,9 @@ I’m Phúc, an IT honors student at the **University of Science, VNU-HCM**. I b
     <td><strong>3 papers</strong> · Co-author<br>MMM 2027 and SoICT 2026</td>
     <td><strong>2 consecutive semesters</strong> · 2024–25<br>Academic Encouragement Scholarship</td>
   </tr>
+  <tr>
+    <td colspan="2"><strong>Top 30</strong> · MoMo Tech Contest 2026 · Student Track · Team ComeForJob</td>
+  </tr>
 </table>
 
 ## Featured projects
