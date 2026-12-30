@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title">
+  <title id="title">Illustration of a VidQuest preview. A train enters a bridge, reaches the matched frame, then leaves the bridge.</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#418acf"/><stop offset=".63" stop-color="#fec8aa"/><stop offset="1" stop-color="#ffe49b"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#5384a5"/><stop offset="1" stop-color="#173555"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="288" height="162" rx="10"/></clipPath>
+    <g id="landscape">
+      <rect width="288" height="162" fill="url(#sky)"/>
+      <circle cx="181" cy="74" r="29" fill="#fff2be"/>
+      <path fill="#ffede0" opacity=".7" d="M22 47h108l-36-3-9-5-17 1-5 4zm170-16h92l-34-3-8-4-11 5z"/>
+      <path fill="#9d8da1" d="M0 61l29 5 24 20 22-8 35 14 40 10 47-10 35-22 32 3 24-25v77H0z"/>
+      <path fill="#4f668c" d="M0 75l30 7 54 21 51 9 81-13 72-29v50H0z"/>
+      <rect y="115" width="288" height="47" fill="url(#sea)"/>
+      <path stroke="#ffdcb3" stroke-linecap="round" opacity=".76" d="M139 119h73m-62 4h37m-12 4h28m-35 6h24m-14 4h22m-48 6h38m-11 8h18"/>
+      <path d="M10 126h27m-7 10h36m-3 15h12m39-10h24m77-14h25m-15 12h54" stroke="#91b8cb"/>
+      <path fill="#142d4b" d="M0 102h288v7H0zm45 6h14v54H45zm90 0h14v54h-14zm90 0h14v54h-14z"/>
+      <path stroke="#142d4b" stroke-width="4" fill="none" d="M0 135l48-28 49 27 45-27 46 27 45-27 55 28"/>
+    </g>
+    <pattern id="windows" width="12" height="10" patternUnits="userSpaceOnUse">
+      <rect width="8" height="7" rx="1" fill="#183850"/>
+    </pattern>
+    <g id="train">
+      <path fill="#fff8de" d="M0 102V83q0-5 6-5h121q10 0 17 10l9 11v3z"/>
+      <path fill="#dc503e" d="M0 94h149l4 6H0z"/>
+      <rect x="5" y="80" width="124" height="10" fill="url(#windows)"/>
+      <path fill="#143652" d="M133 81h4l9 10h-10z"/>
+      <path stroke="#435171" stroke-width="2" d="M47 78v23m49-23v23"/>
+    </g>
+    <path id="hills" fill="#102640" d="M0 95l16 14 23 21 22 9 41 23H0zm288 6-23 9-21 26-45 26h89z"/>
+  </defs>
+  <rect width="1000" height="340" rx="20" fill="#0e2240"/>
+  <g font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" font-size="25" fill="#d3e4ff" text-anchor="middle">
+    <text x="182" y="52">Before</text>
+    <text x="500" y="52" fill="#7bf1de">Match</text>
+    <text x="818" y="52">After</text>
+  </g>
+  <g transform="translate(38 78)" clip-path="url(#frame)">
+    <use xlink:href="#landscape"/><use xlink:href="#train" x="-74"/><use xlink:href="#hills"/>
+  </g>
+  <rect x="349" y="71" width="302" height="176" rx="15" fill="none" stroke="#7bf1de" stroke-width="3"/>
+  <g transform="translate(356 78)" clip-path="url(#frame)">
+    <use xlink:href="#landscape"/><use xlink:href="#train" x="68"/><use xlink:href="#hills"/>
+  </g>
+  <g transform="translate(674 78)" clip-path="url(#frame)">
+    <use xlink:href="#landscape"/><use xlink:href="#train" x="210"/><use xlink:href="#hills"/>
+  </g>
+  <path d="M38 291H962" stroke="#6584aa" stroke-width="2"/>
+  <path d="M38 301H962" stroke="#6584aa" stroke-dasharray="2 12" stroke-width="7"/>
+  <g fill="#d1e4ff"><circle cx="182" cy="291" r="6"/><circle cx="818" cy="291" r="6"/></g>
+  <path d="M490 268h20l-8 10v34h-4v-34z" fill="#7bf1de"/>
+</svg>
