@@ -9,6 +9,10 @@
 
 I’m Phúc, an IT honors student at the **University of Science, VNU-HCM**. I build Java APIs with **Spring Boot** and **PostgreSQL**, make tools for my classmates, and study how people find specific moments in videos.
 
+<p align="center">
+  <a href="https://github.com/Shinkiisme/Shinkiisme/raw/refs/heads/main/assets/Le_Quy_Phuc_CV.pdf"><strong>↓ Download CV (PDF)</strong></a>
+</p>
+
 ## Academic highlights
 
 <table>
