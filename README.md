@@ -25,7 +25,8 @@ I'm Phúc, an IT honors student at the **University of Science, VNU-HCM**. I wor
     <td><strong>2 consecutive semesters</strong> · 2024–25<br>Academic Encouragement Scholarship</td>
   </tr>
   <tr>
-    <td colspan="2"><strong>Top 30</strong> · MoMo Tech Contest 2026 · Student Track · Team ComeForJob</td>
+    <td><strong>Dean’s List</strong> · 2024–25<br>Faculty of Information Technology, HCMUS</td>
+    <td><strong>Top 30</strong> · MoMo Tech Contest 2026<br>Student Track · Team ComeForJob</td>
   </tr>
 </table>
 
