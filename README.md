@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Rust-394960?style=flat&amp;logo=rust&amp;logoColor=white" alt="Rust">
 </p>
 
-I’m Phúc, an IT honors student at the **University of Science, VNU-HCM**. I build Java APIs with **Spring Boot** and **PostgreSQL**, make tools for my classmates, and study how people find specific moments in videos.
+I'm Phúc, an IT honors student at the **University of Science, VNU-HCM**. I work mostly in Java with **Spring Boot** and **PostgreSQL**. Outside of backend work, I build tools for my classmates and study how people search for events in videos.
 
 <p align="center">
   <a href="https://github.com/Shinkiisme/Shinkiisme/raw/refs/heads/main/assets/Le_Quy_Phuc_CV.pdf"><strong>↓ Download CV (PDF)</strong></a>
@@ -35,7 +35,7 @@ I’m Phúc, an IT honors student at the **University of Science, VNU-HCM**. I b
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-6641B5?style=flat&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-087465?style=flat&logo=android&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-394960?style=flat&logo=linux&logoColor=white)
 
-*Where’s my next class, and what’s due tonight?* My university uses three Moodle sites. I started Lumus as a Rust app to sync deadlines across all three. Today it also tracks room changes and exam dates on desktop and Android.
+I started Lumus because our assignments at HCMUS were scattered across three Moodle sites. The first version was a Rust desktop app that put all my deadlines on one screen. Now students can check room changes and exam dates there too, on desktop or Android.
 
 <p align="center">
   <a href="https://lumus-app.vercel.app/#demo">
@@ -49,7 +49,9 @@ I’m Phúc, an IT honors student at the **University of Science, VNU-HCM**. I b
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-347637?style=flat&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-306496?style=flat&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React-106982?style=flat&logo=react&logoColor=white)
 
-*What happens if one agent accepts a draft just as another discards it?* I built the reply drafting API, used row locks to keep a draft from being applied twice, and tested that race in PostgreSQL. I also evaluated the assistant on 39 cases, including four prompt injection attempts.
+I built the Spring Boot API that drafts replies and the React panel where support agents review them. I tested the assistant on 39 support questions, including four prompt injection attempts.
+
+When two agents open the same ticket, a row lock prevents them from applying the same draft twice. One of my PostgreSQL tests simulates an agent accepting a draft just as another discards it.
 
 <p align="center">
   <img src="assets/clarune.png" alt="Clarune test ticket with the AI draft and its supporting knowledge base article enlarged on the right">
@@ -61,7 +63,9 @@ I’m Phúc, an IT honors student at the **University of Science, VNU-HCM**. I b
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-087465?style=flat&logo=fastapi&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-2254A3?style=flat&logo=elasticsearch&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-306496?style=flat&logo=typescript&logoColor=white)
 
-*Which way is the train moving?* A single frame can be ambiguous. I built FastAPI image search endpoints and a preview that shows the moments around a match. With a matching timestamp, I can fetch the surrounding frames in one Elasticsearch query.
+Our team placed **11th** at the 2026 Ho Chi Minh City AI Challenge with VidQuest. I built the FastAPI endpoints for searching videos by image.
+
+It's hard to tell which way the train is moving from the middle frame alone. I added a preview of the frames before and after each match. When the timestamp is accurate, a single Elasticsearch query fetches them all.
 
 <p align="center">
   <img src="assets/vidquest.svg" alt="Illustration of three frames showing a train crossing a bridge, with the search match highlighted in the middle">
@@ -71,8 +75,8 @@ I’m Phúc, an IT honors student at the **University of Science, VNU-HCM**. I b
 
 ## Research
 
-Our team placed **11th** at the 2026 Ho Chi Minh City AI Challenge with VidQuest. I co-authored three papers on the system under the name **Quy-Phuc Le**.
+I'm listed as **Quy-Phuc Le** on three papers about VidQuest.
 
-- **MMM 2027 · Demo track** — Accepted for presentation. We align video search results with the surrounding events.
-- **MMM 2027 · Video Browser Showdown** — Accepted. VidQuest 2.0 lets teammates review candidate frames together.
-- **SoICT 2026** — Selected for presentation. We study how teams refine the timing and order of events in a video search.
+Our paper on collaborative video search was selected for presentation at **SoICT 2026**. It describes how teammates review a sequence of events and adjust the timing of each match.
+
+**MMM 2027** accepted two of our papers. The demo paper looks at how context from the full video helps locate an event. In the **Video Browser Showdown** paper, we describe how teammates share and review search results in VidQuest 2.0.
